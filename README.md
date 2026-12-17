@@ -1,4 +1,4 @@
-# Alaska Highliner (v3.2)
+# Alaska Highliner (v3.3)
 
 Self-contained HTML5 `<canvas>` Alaskan commercial fishing game.
 
